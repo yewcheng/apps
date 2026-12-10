@@ -16,19 +16,19 @@
       "screenshotURLs": [],
       "versions": [
         {
-          "version": "0.1.66",
-          "date": "2026-12-07",
+          "version": "0.1.67",
+          "date": "2026-12-10",
           "localizedDescription": "Automated build.",
-          "downloadURL": "https://raw.githubusercontent.com/yewcheng/apps/main/photodrop/PhotoDrop-0.1.66.ipa",
-          "size": 2998797,
+          "downloadURL": "https://raw.githubusercontent.com/yewcheng/apps/main/photodrop/PhotoDrop-0.1.67.ipa",
+          "size": 3006650,
           "minOSVersion": "16.0"
         }
       ],
-      "version": "0.1.66",
-      "versionDate": "2026-12-07",
+      "version": "0.1.67",
+      "versionDate": "2026-12-10",
       "versionDescription": "Automated build.",
-      "downloadURL": "https://raw.githubusercontent.com/yewcheng/apps/main/photodrop/PhotoDrop-0.1.66.ipa",
-      "size": 2998797
+      "downloadURL": "https://raw.githubusercontent.com/yewcheng/apps/main/photodrop/PhotoDrop-0.1.67.ipa",
+      "size": 3006650
     }
   ],
   "news": []
